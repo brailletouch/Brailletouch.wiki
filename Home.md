@@ -1,6 +1,6 @@
 Línea Braille brailletouch, 40 Guía de Usuario brailletouch.
 
-PUBLICADO POR brailletouch https://github.com/discapacidad5/brailletouch/wiki/_new
+PUBLICADO POR brailletouch https://github.com/brailletouch/Brailletouch/wiki
 
 La información de este documento puede cambiar sin ninguna notificación previa.
 
