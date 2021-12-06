@@ -173,7 +173,7 @@ Pero esto no sería útil para botones como las teclas de enrutamiento, ya que n
 Este es el protocolo que hay que implementar 
 
 HID USB standard for braille displays
-[http://www.usb.org/developers/hidpage/HUTRR78_-_Creation_of_a_Braille_Display_Usage_Page.pdf](url)
+[HID USB standard for braille displays](https://usb.org/sites/default/files/hutrr78_-_creation_of_a_braille_display_usage_page_0.pdf)
 
 REFERENCIAS:
 
